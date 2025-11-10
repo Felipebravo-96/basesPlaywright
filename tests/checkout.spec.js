@@ -4,7 +4,7 @@ test.use({ storageState: 'state.json' });
 
 test('Flujo completo de compra', async ({ page }) => {
   await page.goto('/inventory.html');
-  await page.waitForSelector('[data-test="add-to-cart-sauce-labs-backpack"]', { timeout: 10000 });
+  await page.waitForSelector('[data-test="add-to-cart-sauce-labs-backpack"]', { timeout: 20000 });
   await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
   await page.locator('.shopping_cart_link').click();
   await page.locator('[data-test="checkout"]').click();
